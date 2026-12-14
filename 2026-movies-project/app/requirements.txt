@@ -1,0 +1,9 @@
+Django==6.1.4
+django-allauth==65.23.1
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+dj-rest-auth==7.2.0
+drf-social-oauth2==3.5.1
+drf-spectacular==0.30.0
+social-auth-app-django==6.1.0
+social-auth-core==5.2.0

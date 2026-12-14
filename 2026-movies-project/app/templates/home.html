@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Movie Project" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title>Title</title>
+    </head>
+    <body>
+        <h1>Welcome!</h1>
+        {% if user.is_authenticated %}
+            <p>Ciao {{ user.username }} -</p>
+        {% else %}
+            <form action="{% url "social:begin" 'google-oauth2' %}" method="post">
+                {% csrf_token %}
+                <p>
+                    <input type="submit" value="Login with Google">
+                </p>
+            </form>
+        {% endif %}
+    </body>
+</html>
